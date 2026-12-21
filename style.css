@@ -1,5 +1,7 @@
 body {
     font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 40px auto;
     padding: 0 16px;
     line-height: 1.6;
     color: #222;
@@ -32,8 +34,6 @@ a:hover {
 
 content {
     background: rgba(255, 255, 255, 0.9);
-    max-width: 700px;
-    margin: 40px auto;
     padding: 24px;
     border-radius: 8px;
 }
